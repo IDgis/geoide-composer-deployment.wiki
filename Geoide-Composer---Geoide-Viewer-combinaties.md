@@ -9,3 +9,5 @@ limburg  3070      9000
 zeeland  3080      9050
 brabant  3040      9010 
 ```
+
+De namen van services hebben als prefix ``geoide-composer-``, bijv ``geoide-composer-default``.
