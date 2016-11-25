@@ -1,11 +1,11 @@
 De volgende combinaties van Composer en Viewer zijn geinstalleerd:
 
 ```
-Composer        Viewer
-test    3040     9010
-acc     3050     9000
-odru    3060     9003
-limburg 3070     9000
-zeeland 3080     9050
-brabant 3040     9010 
+Composer         Viewer
+default  3040      9010  default demo combi
+acc      3050      9000
+odru     3060      9003
+limburg  3070      9000
+zeeland  3080      9050
+brabant  3040      9010 
 ```
