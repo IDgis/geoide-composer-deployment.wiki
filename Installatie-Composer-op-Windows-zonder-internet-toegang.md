@@ -14,15 +14,23 @@ Er worden 3 zip bestanden opgeleverd:
 - Installeren van Meteor
 - Installeren van Geoide Composer
 
-### Installatie van MongoDB
-``Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren). ``
- Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Files of C:\Program Files (x86)
+### Installatie van MongoDB als Windows service
+#### Installatie MongoDB
+``
+Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
+``
+Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Files\ of C:\Program Files (x86)\.
 
-``Open het bestand mongodb-2.6.12.zip en kopieer de foler mongodb naar de C: schijf.``
-
-
-
-
+#### MongoDB als Windows service starten
+`` 
+Open het bestand mongodb-2.6.12.zip en kopieer de folder mongodb\ naar de C: schijf.
+``
+Het resultaat is dan C:\mongodb\   
+Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
+``
+C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
+``
+Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.
 
 ### Installatie van Meteor
 - download meteor.zip
