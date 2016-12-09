@@ -42,7 +42,6 @@ Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH
 ``
 
 
-
 ## Installatie van Geoide Composer als Windows service
 ### Installatie Geoide Composer 
 ....
@@ -54,3 +53,4 @@ Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH
 ....
 
 # Verificatie
+....
