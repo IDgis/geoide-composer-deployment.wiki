@@ -88,17 +88,18 @@ Elk meteor programma moet een uniek poort nummer krijgen.
 De database van Geoide composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
 Stappen:
 
-```
-1. stop de service ``geoide-composer``   
+``
+1. stop de service geoide-composer   
 2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
 Voer het restore commando uit:   
-``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``   
+C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer   
 Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
 3. (her)start de service ``geoide-composer``  
-```
+``
 
 # Verificatie
 ``
-Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.   ``
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.
+``   
 
 Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
