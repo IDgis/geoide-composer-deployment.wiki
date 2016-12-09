@@ -1,5 +1,7 @@
 # Benodigdheden
-Geoide Composer maakt gebruik van Meteor als runtime omgeving. Meteor maakt weer gebruik van MongoDB als database systeem.
+Geoide Composer maakt gebruik van Meteor als runtime omgeving. Meteor maakt weer gebruik van MongoDB als database systeem.   
+De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.   
+Een initiele database voor Crs2 wordt meegeleverd.   
 Benodigde ruimte op C: of D: schijf ca 5 Gb.
 
 Er worden 3 zip bestanden opgeleverd:
