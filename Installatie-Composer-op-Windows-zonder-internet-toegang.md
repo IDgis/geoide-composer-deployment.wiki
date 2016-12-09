@@ -24,14 +24,23 @@ Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Fil
 Open het bestand mongodb-2.6.12.zip en kopieer de folder mongodb\ naar de C: schijf.   
 ``   
 Het resultaat is dan C:\mongodb\   
-Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\
 ``   
+Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
+Voer het volgenden commando uit:   
 C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
 ``   
 Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.   
 
 ## Installatie van Meteor
-- download meteor.zip
+``download meteor-[versie].zip``    
+`` 
+Open het bestand meteor-[versie].zip en kopieer de folder .meteor\ naar de C: schijf.
+``      
+``
+Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH.
+``
+
+
 
 ## Installatie van Geoide Composer
 
