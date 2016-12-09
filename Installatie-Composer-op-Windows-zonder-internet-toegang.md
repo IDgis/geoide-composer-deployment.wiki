@@ -47,13 +47,46 @@ Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH
 
 ## Installatie van Geoide Composer als Windows service
 #### Installatie Geoide Composer 
-....
+``Open het bestand geoide-composer-[versie].zip en kopieer de folder geoide-composer\ naar de C: schijf.``   
+Het resultaat is dan C:\geoide-composer
 
 #### Geoide Composer als Windows service starten
-....
+1. Open een terminal (als administrator uitvoeren) en ga naar folder ``C:\geoide-composer\nssm\`` en   
+start de batch bestand nssm-install-meteor-service.bat met de volgende parameters:   
+``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``   
+``nssm-install-meteor-service.bat C: geoide-composer 3010``   
+2. Start Windows Service beheer op.     
+3. Ga naar de service ``geoide-composer`` en start de service.   
+
+NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen   
+   
+##### Toelichting bij Geoide-Composer als service starten:
+Parameters nssm-install-meteor-service.bat:   
+``[lokatie meteor installaties]`` hoofdlokatie van Geoide composer installaties bijv. ``C:``   
+``[meteor programma naam]`` een subfolder van de hoofdlokatie bijv. ``geoide-composer-test``   
+  De *service naam* en *database naam* worden gelijk aan de *programma naam*   
+``[meteor poort]``
+Kies meteor poorten uit de reeks 3010, 3020, 3030 etc.   
+Elk meteor programma moet een uniek poort nummer krijgen.   
+*Voorbeelden:*   
+1. bij installatie op ``C:\geoide-composer-test\`` :   
+      ``nssm-install-meteor-service.bat  C:  geoide-composer-test  3010``   
+   de service en database naam worden dan 'geoide-composer-test'   
+2. bij installatie op ``C:\geoide-composer\live\`` :   
+      ``nssm-install-meteor-service.bat  C:\geoide-composer  live  3020``   
+   de service en database naam worden dan 'live'    
+  
 
 ## Installeren van initiele database
-....
+#### Installeren initieele dataset voor CRS in Geoide Composer 
+De database van Geoide composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
+1. stop de service ``geoide-composer``   
+2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
+Voer het restore commando uit:   
+``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``   
+Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
+3. (her)start de service ``geoide-composer`` 
 
 # Verificatie
-....
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.   
+Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
