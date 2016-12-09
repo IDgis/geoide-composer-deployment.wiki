@@ -20,18 +20,22 @@ Er worden 3 zip bestanden opgeleverd:
 ``
 Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
 ``   
+
 Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Files\ of C:\Program Files (x86)\.
 
 #### MongoDB als Windows service starten
 `` 
 Open het bestand mongodb-2.6.12.zip en kopieer de folder mongodb\ naar de C: schijf.   
 ``   
+
 Het resultaat is dan C:\mongodb\   
+
 ``   
 Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
-Voer het volgenden commando uit:   
+Voer het volgende commando uit:   
 C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
 ``   
+
 Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.   
 
 ## Installatie van Meteor
@@ -48,6 +52,7 @@ Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH
 ## Installatie van Geoide Composer als Windows service
 #### Installatie Geoide Composer 
 ``Open het bestand geoide-composer-[versie].zip en kopieer de folder geoide-composer\ naar de C: schijf.``   
+
 Het resultaat is dan C:\geoide-composer
 
 #### Geoide Composer als Windows service starten
@@ -57,6 +62,7 @@ start de batch bestand nssm-install-meteor-service.bat met de volgende parameter
 ``nssm-install-meteor-service.bat C: geoide-composer 3010``   
 2. Start Windows Service beheer op.     
 3. Ga naar de service ``geoide-composer`` en start de service.   
+
 
 NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen   
    
@@ -80,13 +86,19 @@ Elk meteor programma moet een uniek poort nummer krijgen.
 ## Installeren van initiele database
 #### Installeren initieele dataset voor CRS in Geoide Composer 
 De database van Geoide composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
+Stappen:
+
+```
 1. stop de service ``geoide-composer``   
 2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
 Voer het restore commando uit:   
 ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``   
 Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
-3. (her)start de service ``geoide-composer`` 
+3. (her)start de service ``geoide-composer``  
+```
 
 # Verificatie
-Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.   
+``
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.   ``
+
 Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
