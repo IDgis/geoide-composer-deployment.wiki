@@ -11,6 +11,7 @@ Er worden 3 zip bestanden opgeleverd:
 - Installeren van MongoDB
 - Installeren van Meteor
 - Installeren van Geoide Composer
+- Installeren van initiele database
 
 ## Installatie van MongoDB als Windows service
 ### Installatie MongoDB
