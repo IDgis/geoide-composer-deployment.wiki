@@ -69,12 +69,11 @@ Het resultaat is dan C:\geoide-composer
 start de batch bestand nssm-install-meteor-service.bat met de volgende parameters:   
 ``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``   
 
-Voorbeeld:
-``nssm-install-meteor-service.bat C: geoide-composer 3010``   
+Voorbeeld: nssm-install-meteor-service.bat C: geoide-composer 3010
 
-``[lokatie meteor installaties]`` schijfletter van Geoide Composer installatie bijv. ``C:``   
-``[meteor applicatienaam]`` : ``geoide-composer``   
-``[meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010``
+[lokatie meteor installaties] schijfletter van Geoide Composer installatie bijv. C:
+[meteor applicatienaam] : geoide-composer
+[meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010
 
 2. Start Windows Service beheer op, selecteer de service ``geoide-composer`` en start de service.
   
@@ -85,7 +84,7 @@ De database van Geoide Composer moet vóór eerste gebruik worden gevuld.
 Stappen:
 
 1. Stop de Windows service ``geoide-composer``   
-2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
+2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   ?????????????
    Voer het restore commando uit:   
    ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``    
    Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
@@ -113,11 +112,11 @@ Dit bestand kan gewijzigd worden met een teksteditor zoals Windows kladblok of N
 De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie:
   * reloadConfigUrl - dit is de url van de Geoide Viewer.
      ``<VIEWER-HOST>`` is de host naam waarop de Geoide Viewer is geïnstalleerd   
-     ``<VIEWER-POORT>`` is de poort waarop de Geoide Viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie   
+     ``<VIEWER-POORT>`` is de poort waarop de Geoide Viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie.
     Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
     Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
-    Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
+    Bijv   "C:/geoide-composer/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
 
 #### Locatie van Geoide Composer opgeven aan de Geoide Viewer 
 In de configuratie van Geoide Viewer staan de url's waarmee de database van Geoide Composer kan worden opgehaald.   
@@ -147,7 +146,7 @@ De Composer geeft na een wijziging een signaal aan de Viewer om de configuratie 
 
 # Verificatie
 ``
-Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van Geoide Composer is opgegeven.
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is, default 3010, wat met de installatie van Geoide Composer is opgegeven.
 ``   
 
 Als alles goed is, verschijnt het hoofdscherm van de Composer en zijn de initieel geladen services, lagen en kaarten zichtbaar.
