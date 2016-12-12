@@ -41,17 +41,17 @@ Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.
 ## Installatie van Meteor
 
 `` 
-Open het bestand meteor-[versie].zip en kopieer de folder .meteor\ naar de C: schijf.
+Pak het bestand meteor-[versie].zip uit in de map C:\. Dit resulteert in de map C:\.meteor
 ``      
 
 `` 
-Voeg het pad naar meteor (C:\.meteor) toe aan de systeem omgevingsvariabele PATH.
+Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
 ``
 
 
 ## Installatie van Geoide Composer als Windows service
 #### Installatie Geoide Composer 
-``Open het bestand geoide-composer-[versie].zip en kopieer de folder geoide-composer\ naar de C: schijf.``   
+``Pak het bestand geoide-composer-[versie].zip uit in de map C:\.``   
 
 Het resultaat is dan C:\geoide-composer
 
@@ -59,42 +59,32 @@ Het resultaat is dan C:\geoide-composer
 1. Open een terminal (als administrator uitvoeren) en ga naar folder ``C:\geoide-composer\nssm\`` en   
 start de batch bestand nssm-install-meteor-service.bat met de volgende parameters:   
 ``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``   
-``nssm-install-meteor-service.bat C: geoide-composer 3010``   
-2. Start Windows Service beheer op.     
-3. Ga naar de service ``geoide-composer`` en start de service.   
-   
-##### Toelichting bij Geoide Composer als service starten:
-Parameters nssm-install-meteor-service.bat:   
-``[lokatie meteor installaties]`` hoofdlokatie van Geoide Composer installaties bijv. ``C:``   
-``[meteor programma naam]`` een subfolder van de hoofdlokatie bijv. ``geoide-composer-test``   
-  De *service naam* en *database naam* worden gelijk aan de *programma naam*   
-``[meteor poort]``
-Kies meteor poorten uit de reeks 3010, 3020, 3030 etc.   
-Elk meteor programma moet een uniek poort nummer krijgen.   
-*Voorbeelden:*   
-1. bij installatie op ``C:\geoide-composer-test\`` :   
-      ``nssm-install-meteor-service.bat  C:  geoide-composer-test  3010``   
-   de service en database naam worden dan 'geoide-composer-test'   
-2. bij installatie op ``C:\geoide-composer\live\`` :   
-      ``nssm-install-meteor-service.bat  C:\geoide-composer  live  3020``   
-   de service en database naam worden dan 'live'    
-  
 
+Voorbeeld:
+``nssm-install-meteor-service.bat C: geoide-composer 3010``   
+
+``[lokatie meteor installaties]`` schijfletter van Geoide Composer installatie bijv. ``C:``   
+``[meteor applicatienaam]`` : ``geoide-composer``   
+``[meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010``
+
+2. Start Windows Service beheer op, selecteer de service ``geoide-composer`` en start de service.
+  
 ## Installeren van initiële database
-#### Installeren initiële dataset voor CRS in Geoide Composer 
-De database van Geoide Composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
+#### Installeren initiële dataset voor CRS2 in Geoide Composer 
+De database van Geoide Composer moet vóór eerste gebruik worden gevuld.  
+
 Stappen:
 
-1. stop de service ``geoide-composer``   
+1. Stop de Windows service ``geoide-composer``   
 2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
    Voer het restore commando uit:   
    ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``    
    Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
-3. (her)start de service ``geoide-composer``  
+3. Start de service ``geoide-composer``  
 
 
-## Configuratie van Geoide Composer en Geoide Viewer 
-#### Lokatie van de Geoide Viewer opgeven aan Geoide Composer
+## Configuratie van Geoide Composer met Geoide Viewer 
+#### Locatie van de Geoide Viewer opgeven aan Geoide Composer
  De configuratie van de Geoide Composer staat in het bestand ``C:\geoide-composer\conf\settings.json``     
  Dit bestand heeft de volgende structuur:
  
@@ -120,7 +110,7 @@ De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
     Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
 
-#### Lokatie van Geoide Composer opgeven aan de Geoide Viewer 
+#### Locatie van Geoide Composer opgeven aan de Geoide Viewer 
 In de configuratie van Geoide Viewer staan de url's waarmee de database van Geoide Composer kan worden opgehaald.   
 Het configuratie bestand staat in ``crs-geoide.conf``, bijvoorbeeld:   
 ``C:\geoide-crs\conf\crs-geoide.conf``
@@ -129,11 +119,11 @@ In de 'resources' items staat de url van de Geoide Composer:
 
       geoide.service.components{
           mapProvider {              
-              resources.maps = "http://localhost:3020/json-gv-api-maps"
-              resources.services = "http://localhost:3020/json-gv-api-services"
-              resources.featureTypes = "http://localhost:3020/json-gv-api-featuretypes"
-              resources.serviceLayers = "http://localhost:3020/json-gv-api-servicelayers"
-              resources.layers = "http://localhost:3020/json-gv-api-layers"
+              resources.maps = "http://localhost:3010/json-gv-api-maps"
+              resources.services = "http://localhost:3010/json-gv-api-services"
+              resources.featureTypes = "http://localhost:3010/json-gv-api-featuretypes"
+              resources.serviceLayers = "http://localhost:3010/json-gv-api-servicelayers"
+              resources.layers = "http://localhost:3010/json-gv-api-layers"
               configDir = null
           }
           imageProvider {
@@ -141,16 +131,16 @@ In de 'resources' items staat de url van de Geoide Composer:
           }
       }   
    
-Pas hier de url aan (meestal alleen het poortnummer dat bij installatie van Geoide Composer is opgegeven).
+Pas zo nodig het poortnummer aan dat bij installatie van Geoide Composer is opgegeven.
 
-Toelichting: deze urls worden aangeroepen, telkens als de Composer een refresh commando richting de Viewer geeft.   
-Hierdoor kan de Viewer het kaartbeeld vernieuwen als in de Composer aanpassingen zijn aangebracht.
+Toelichting: Deze urls worden aangeroepen, telkens als met de Composer een wijziging wordt opgeslagen.   
+De Composer geeft na een wijziging een signaal aan de Viewer om de configuratie opnieuw op te halen.
 
 # Verificatie
 ``
 Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van Geoide Composer is opgegeven.
 ``   
 
-Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
+Als alles goed is, verschijnt het hoofdscherm van de Composer en zijn de initieel geladen services, lagen en kaarten zichtbaar.
 
 NB. Het opstarten in de browser, nadat de service is gestart, kan enige tijd duren omdat meteor eerst de applicatie moet bouwen.   
