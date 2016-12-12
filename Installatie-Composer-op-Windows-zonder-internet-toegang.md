@@ -30,7 +30,7 @@ Pak het bestand mongodb-2.6.12.zip uit in de map C:\ .
 
 Het resultaat is dan C:\mongodb\   
 
-``   
+``
 Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar 
 ``
 
