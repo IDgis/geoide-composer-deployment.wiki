@@ -32,10 +32,11 @@ Het resultaat is dan C:\mongodb\
 
 ``   
 Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar 
+<br>
 C:\Program Files\MongoDB 2.6 Standard\bin\
-``
-``   
-Voer het volgende commando uit:   
+<br>
+Voer het volgende commando uit:
+<br>
 C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
 ``   
 
