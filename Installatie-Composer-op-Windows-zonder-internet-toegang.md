@@ -4,7 +4,7 @@ De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.
 Een initiële database voor Crs2 wordt meegeleverd.   
 Benodigde ruimte op C: of D: schijf ca 5 Gb.
 
-Er worden 3 zip bestanden opgeleverd:
+Er worden 3 zip bestanden via mail aangeleverd:
 - mongodb-2.6.12.zip met mongo installatie bestand en mongo configuratie
 - meteor-[versie].zip met een geinstalleerde versie van meteor
 - geoide-composer-[versie].zip met een geinstalleerde versie van Geoide Composer
