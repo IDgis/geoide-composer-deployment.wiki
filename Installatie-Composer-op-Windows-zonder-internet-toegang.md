@@ -98,8 +98,32 @@ Stappen:
 
 ## Configuratie van Geoide-Composer en Geoide-Viewer 
 #### Lokatie van de Geoide-Viewer opgeven aan Geoide-Composer
-#### Lokatie van Geoide-Composer opgeven aan de Geoide-Viewer 
+ De configuratie van de Geoide-Composer staat in het bestand ``C:\geoide-composer\conf\settings.json``     
+ Dit bestand heeft de volgende structuur:
+ 
+    {
+      "viewer": {
+        "reloadConfigUrl": "http://<VIEWER-HOST>:<VIEWER-POORT>/geoide/refresh"
+      },
+      "legendGraphic": {
+        "uploadFolder": "C:/geoide-crs-config/images/"
+      },
+      "requestcache": {
+        "delay" : 600000 
+      }
+    }
 
+Dit bestand kan gewijzigd worden met een teksteditor zoals Windows kladblok of NotePad++.   
+De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie:
+  * reloadConfigUrl - dit is de url van de Geoide Viewer.
+     ``<VIEWER-HOST>`` is de host naam waarop de Geoide viewer is geïnstalleerd   
+     ``<VIEWER-POORT>`` is de poort waarop de Geoide viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie   
+    Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
+    Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
+  * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
+    Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
+
+#### Lokatie van Geoide-Composer opgeven aan de Geoide-Viewer 
 In de configuratie van Geoide-Viewer staan de url's waarmee de database van Geoide-Composer kan worden opgehaald.   
 Het configuratie bestand staat in ``crs-geoide.conf``, bijvoorbeeld:   
 ``C:\geoide-crs\conf\crs-geoide.conf``
