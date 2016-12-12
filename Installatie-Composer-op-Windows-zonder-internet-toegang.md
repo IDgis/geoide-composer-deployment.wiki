@@ -39,6 +39,7 @@ C:\Program Files\MongoDB 2.6 Standard\bin\
 ``
 
 Voer het volgende commando uit:
+
 ``
 C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
 ``   
