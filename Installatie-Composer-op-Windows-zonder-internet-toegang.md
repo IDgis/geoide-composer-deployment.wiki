@@ -32,7 +32,9 @@ Het resultaat is dan C:\mongodb\
 
 ``   
 Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar 
-C:\Program Files\MongoDB 2.6 Standard\bin\   
+C:\Program Files\MongoDB 2.6 Standard\bin\
+``
+``   
 Voer het volgende commando uit:   
 C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
 ``   
@@ -42,8 +44,9 @@ Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.
 ## Installatie van Meteor
 
 `` 
-Pak het bestand meteor-[versie].zip uit in de map C:\. Dit resulteert in de map C:\.meteor
+Pak het bestand meteor-[versie].zip uit in de map C:\. 
 ``      
+Dit resulteert in de map C:\.meteor
 
 `` 
 Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
