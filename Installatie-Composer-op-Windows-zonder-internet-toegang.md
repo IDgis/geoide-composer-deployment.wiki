@@ -62,9 +62,6 @@ start de batch bestand nssm-install-meteor-service.bat met de volgende parameter
 ``nssm-install-meteor-service.bat C: geoide-composer 3010``   
 2. Start Windows Service beheer op.     
 3. Ga naar de service ``geoide-composer`` en start de service.   
-
-
-NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen   
    
 ##### Toelichting bij Geoide Composer als service starten:
 Parameters nssm-install-meteor-service.bat:   
@@ -155,3 +152,5 @@ Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is w
 ``   
 
 Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
+
+NB. Het opstarten in de browser, nadat de service is gestart, kan enige tijd duren omdat meteor eerst de applicatie moet bouwen.   
