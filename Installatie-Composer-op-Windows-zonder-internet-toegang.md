@@ -1,7 +1,7 @@
 # Benodigdheden
 Geoide Composer maakt gebruik van Meteor als runtime omgeving. Meteor maakt weer gebruik van MongoDB als database systeem.   
 De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.   
-Een initiele database voor Crs2 wordt meegeleverd.   
+Een initiële database voor Crs2 wordt meegeleverd.   
 Benodigde ruimte op C: of D: schijf ca 5 Gb.
 
 Er worden 3 zip bestanden opgeleverd:
@@ -13,7 +13,7 @@ Er worden 3 zip bestanden opgeleverd:
 - Installeren van MongoDB
 - Installeren van Meteor
 - Installeren van Geoide Composer
-- Installeren van initiele database
+- Installeren van initiële database
 
 ## Installatie van MongoDB als Windows service
 #### Installatie MongoDB
@@ -83,19 +83,47 @@ Elk meteor programma moet een uniek poort nummer krijgen.
    de service en database naam worden dan 'live'    
   
 
-## Installeren van initiele database
-#### Installeren initieele dataset voor CRS in Geoide Composer 
+## Installeren van initiële database
+#### Installeren initiële dataset voor CRS in Geoide Composer 
 De database van Geoide composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
 Stappen:
 
-``
-1. stop de service geoide-composer   
+1. stop de service ``geoide-composer``   
 2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   
-Voer het restore commando uit:   
-C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer   
-Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
+   Voer het restore commando uit:   
+   ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``    
+   Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
 3. (her)start de service ``geoide-composer``  
-``
+
+
+## Configuratie van Geoide-Composer en Geoide-Viewer 
+#### Lokatie van de Geoide-Viewer opgeven aan Geoide-Composer
+#### Lokatie van Geoide-Composer opgeven aan de Geoide-Viewer 
+
+In de configuratie van Geoide-Viewer staan de url's waarmee de database van Geoide-Composer kan worden opgehaald.   
+Het configuratie bestand staat in ``crs-geoide.conf``, bijvoorbeeld:   
+``C:\geoide-crs\conf\crs-geoide.conf``
+
+In de 'resources' items staat de url van de Geoide-Composer:   
+
+      geoide.service.components{
+          mapProvider {              
+              resources.maps = "http://localhost:3020/json-gv-api-maps"
+              resources.services = "http://localhost:3020/json-gv-api-services"
+              resources.featureTypes = "http://localhost:3020/json-gv-api-featuretypes"
+              resources.serviceLayers = "http://localhost:3020/json-gv-api-servicelayers"
+              resources.layers = "http://localhost:3020/json-gv-api-layers"
+              configDir = null
+          }
+          imageProvider {
+              dir = null
+          }
+      }   
+   
+Pas hier de url aan (meestal alleen het poortnummer dat bij installatie van Geoide Composer is opgegeven).
+
+Toelichting: deze urls worden aangeroepen, telkens als de Composer een refresh commando richting de Viewer geeft.   
+Hierdoor kan de Viewer het kaartbeeld vernieuwen als in de Composer aanpassingen zijn aangebracht.
 
 # Verificatie
 ``
