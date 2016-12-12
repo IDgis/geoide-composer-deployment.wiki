@@ -32,7 +32,9 @@ Het resultaat is dan C:\mongodb\
 
 ``   
 Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar 
+``
 
+``
 C:\Program Files\MongoDB 2.6 Standard\bin\
 ``
 Voer het volgende commando uit:
