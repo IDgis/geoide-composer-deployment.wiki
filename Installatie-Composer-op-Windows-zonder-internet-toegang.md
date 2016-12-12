@@ -7,7 +7,7 @@ Benodigde ruimte op C: of D: schijf ca 5 Gb.
 Er worden 3 zip bestanden opgeleverd:
 - mongodb-2.6.12.zip met mongo installatie bestand en mongo configuratie
 - meteor-[versie].zip met een geinstalleerde versie van meteor
-- geoide-composer-[versie].zip met een geinstalleerde versie van geoide composer
+- geoide-composer-[versie].zip met een geinstalleerde versie van Geoide Composer
 
 # Stappen
 - Installeren van MongoDB
@@ -66,9 +66,9 @@ start de batch bestand nssm-install-meteor-service.bat met de volgende parameter
 
 NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen   
    
-##### Toelichting bij Geoide-Composer als service starten:
+##### Toelichting bij Geoide Composer als service starten:
 Parameters nssm-install-meteor-service.bat:   
-``[lokatie meteor installaties]`` hoofdlokatie van Geoide composer installaties bijv. ``C:``   
+``[lokatie meteor installaties]`` hoofdlokatie van Geoide Composer installaties bijv. ``C:``   
 ``[meteor programma naam]`` een subfolder van de hoofdlokatie bijv. ``geoide-composer-test``   
   De *service naam* en *database naam* worden gelijk aan de *programma naam*   
 ``[meteor poort]``
@@ -85,7 +85,7 @@ Elk meteor programma moet een uniek poort nummer krijgen.
 
 ## Installeren van initiële database
 #### Installeren initiële dataset voor CRS in Geoide Composer 
-De database van Geoide composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
+De database van Geoide Composer kan voor gebruik worden gevuld. Er is data beschikbaar gemaakt voor CRS2 gebruikers.   
 Stappen:
 
 1. stop de service ``geoide-composer``   
@@ -96,9 +96,9 @@ Stappen:
 3. (her)start de service ``geoide-composer``  
 
 
-## Configuratie van Geoide-Composer en Geoide-Viewer 
-#### Lokatie van de Geoide-Viewer opgeven aan Geoide-Composer
- De configuratie van de Geoide-Composer staat in het bestand ``C:\geoide-composer\conf\settings.json``     
+## Configuratie van Geoide Composer en Geoide Viewer 
+#### Lokatie van de Geoide Viewer opgeven aan Geoide Composer
+ De configuratie van de Geoide Composer staat in het bestand ``C:\geoide-composer\conf\settings.json``     
  Dit bestand heeft de volgende structuur:
  
     {
@@ -116,19 +116,19 @@ Stappen:
 Dit bestand kan gewijzigd worden met een teksteditor zoals Windows kladblok of NotePad++.   
 De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie:
   * reloadConfigUrl - dit is de url van de Geoide Viewer.
-     ``<VIEWER-HOST>`` is de host naam waarop de Geoide viewer is geïnstalleerd   
-     ``<VIEWER-POORT>`` is de poort waarop de Geoide viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie   
+     ``<VIEWER-HOST>`` is de host naam waarop de Geoide Viewer is geïnstalleerd   
+     ``<VIEWER-POORT>`` is de poort waarop de Geoide Viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie   
     Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
     Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
     Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
 
-#### Lokatie van Geoide-Composer opgeven aan de Geoide-Viewer 
-In de configuratie van Geoide-Viewer staan de url's waarmee de database van Geoide-Composer kan worden opgehaald.   
+#### Lokatie van Geoide Composer opgeven aan de Geoide Viewer 
+In de configuratie van Geoide Viewer staan de url's waarmee de database van Geoide Composer kan worden opgehaald.   
 Het configuratie bestand staat in ``crs-geoide.conf``, bijvoorbeeld:   
 ``C:\geoide-crs\conf\crs-geoide.conf``
 
-In de 'resources' items staat de url van de Geoide-Composer:   
+In de 'resources' items staat de url van de Geoide Composer:   
 
       geoide.service.components{
           mapProvider {              
@@ -151,7 +151,7 @@ Hierdoor kan de Viewer het kaartbeeld vernieuwen als in de Composer aanpassingen
 
 # Verificatie
 ``
-Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van geoide-composer is opgegeven.
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is wat met de installatie van Geoide Composer is opgegeven.
 ``   
 
 Als alles goed is, verschijnt na enige tijd het hoofdscherm van de Composer en zijn er ook al services, lagen en kaarten geconfigureerd.   
