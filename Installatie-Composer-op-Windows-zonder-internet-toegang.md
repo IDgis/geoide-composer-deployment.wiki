@@ -21,7 +21,7 @@ Er worden 3 zip bestanden via mail aangeleverd:
 Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
 ``   
 
-Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Files\ of C:\Program Files (x86)\.
+Mongo wordt in de standaard Windows folders geinstalleerd C:\Program Files\ .
 
 #### MongoDB als Windows service starten
 `` 
