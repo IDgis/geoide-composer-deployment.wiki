@@ -16,6 +16,9 @@ Er worden 3 zip bestanden via mail aangeleverd:
 - Installeren van initiële database
 
 ## Installatie van MongoDB als Windows service
+#### Algemeen
+Onderstaande instructie gaat uit van installatie op C:. De Geoide Composer kan ook op een andere schijf worden geïnstalleerd. Lees in dat geval de door u gekozen schijfletter waar in onderstaande instructie schijf C wordt genoemd.
+
 #### Installatie MongoDB
 ``
 Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
