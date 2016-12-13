@@ -27,6 +27,10 @@ Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-
 
 Mongo wordt in de standaard Windows folders geinstalleerd C:\Program Files\ .
 
+`` 
+Voeg het pad "C:\Program Files\MongoDB 2.6 Standard\bin" toe aan de systeem omgevingsvariabele PATH.
+``
+
 #### MongoDB als Windows service starten
 `` 
 Pak het bestand mongodb-2.6.12.zip uit in de map C:\ .
@@ -35,18 +39,16 @@ Pak het bestand mongodb-2.6.12.zip uit in de map C:\ .
 Het resultaat is dan C:\mongodb\   
 
 ``
-Open een terminal (DOS prompt)als Administrator (run as administrator) en ga naar 
+Open een terminal (DOS prompt) als Administrator (run as administrator)
 ``
 
-``
-C:\Program Files\MongoDB 2.6 Standard\bin\
-``
-
-Voer het volgende commando uit:
+Voer het volgende commando uit** :
 
 ``
-C:\Program Files\MongoDB 2.6 Standard\bin> mongod --config  C:\mongodb\config\mongo.config --install
+mongod --config  C:\mongodb\config\mongo.config --install
 ``   
+
+** Als mongodb-2.6.12.zip in een andere schijf dan C: is uitgepakt, pas dan eerst de schijfletter in mongo.config aan.
 
 Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.   
 
@@ -55,7 +57,7 @@ Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.
 `` 
 Pak het bestand meteor-[versie].zip uit in de map C:\. 
 ``      
-Dit resulteert in de map C:\\.meteor
+Dit resulteert in de map C:\.meteor
 
 `` 
 Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
