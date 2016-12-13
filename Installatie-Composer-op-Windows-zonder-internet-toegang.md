@@ -71,7 +71,7 @@ Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
 Het resultaat is dan C:\geoide-composer
 
 #### Geoide Composer als Windows service starten
-1. Open een terminal (als administrator uitvoeren) en ga naar folder ``C:\geoide-composer\nssm\`` en   
+1. Open een terminal (als administrator uitvoeren) en ga naar folder ``C:\geoide-composer\nssm\`` en 
 start het batch bestand ``nssm-install-meteor-service.bat`` met de volgende parameters:   
 ``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``     
 Voorbeeld: ``nssm-install-meteor-service.bat C: geoide-composer 3010``    
@@ -109,10 +109,11 @@ Stappen:
     }
 
 Dit bestand kan gewijzigd worden met een teksteditor zoals Windows kladblok of NotePad++.   
-De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie:
-  * reloadConfigUrl - dit is de url van de Geoide Viewer.
-     ``<VIEWER-HOST>`` is de host naam waarop de Geoide Viewer is geïnstalleerd   
-     ``<VIEWER-POORT>`` is de poort waarop de Geoide Viewer is te benaderen (bijvoorbeeld 9000). Deze kan gevonden worden in de viewer configuratie.
+De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie:   
+  * reloadConfigUrl - dit is de url van de Geoide Viewer.   
+     ``<VIEWER-HOST>`` is de host naam waarop de Geoide Viewer is geïnstalleerd    
+     ``<VIEWER-POORT>`` is de poort waarop de Geoide Viewer is te benaderen (bijvoorbeeld 9000).    
+    Deze kan gevonden worden in de viewer configuratie.   
     Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
     Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
@@ -146,7 +147,7 @@ De Composer geeft na een wijziging een signaal aan de Viewer om de configuratie 
 
 # Verificatie
 ``
-Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is, default 3010, wat met de installatie van Geoide Composer is opgegeven.
+Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is, wat met de installatie van Geoide Composer is opgegeven (default 3010).
 ``   
 
 Als alles goed is, verschijnt het hoofdscherm van de Composer en zijn de initieel geladen services, lagen en kaarten zichtbaar.
