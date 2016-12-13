@@ -5,10 +5,10 @@ Een initiële database voor CRS2 wordt meegeleverd.
 Benodigde ruimte op C: of D: schijf ca 2 Gb.
 
 Er worden 4 zip bestanden via mail aangeleverd:
-- 7z.zip met het 7-zip zip/unzip programma, nodig bij het uitpakken van zip bestanden
-- mongodb-2.6.12.zip met mongo installatie bestand en mongo configuratie
-- meteor-[versie].zip met een geinstalleerde versie van meteor
-- geoide-composer-[versie].zip met een geinstalleerde versie van Geoide Composer
+- 7z.zip met het 7z zip/unzip programma, nodig bij het uitpakken van 7z bestanden
+- mongodb-2.6.12.7z met mongo installatie bestand en mongo configuratie
+- meteor-[versie].7z met een geinstalleerde versie van meteor
+- geoide-composer-[versie].7z met een geinstalleerde versie van Geoide Composer
 
 # Stappen
 - Installeren van 7z
@@ -24,13 +24,13 @@ Onderstaande instructie gaat uit van installatie op C:. De Geoide Composer kan o
 ``Open het bestand 7z.zip en kopieer het bestand 7z1604-x64.exe naar een tijdelijke folder.``    
 ``Dubbelklik op het installatie bestand om de installatie uit te voeren.``    
 
-Pak vervolgens alle andere zip files uit met 7z. 
+Pak vervolgens alle andere .7z files uit met 7z. 
 
 ## Installatie van MongoDB als Windows service
 
 #### Installatie MongoDB
 ``
-Open het bestand mongodb-2.6.12.zip en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
+Open het bestand mongodb-2.6.12.7z en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
 ``   
 
 Mongo wordt in de standaard Windows folders geinstalleerd C:\Program Files\ .
@@ -41,7 +41,7 @@ Voeg het pad "C:\Program Files\MongoDB 2.6 Standard\bin" toe aan de systeem omge
 
 #### MongoDB als Windows service starten
 `` 
-Pak het bestand mongodb-2.6.12.zip uit in de map C:\ .
+Pak het bestand mongodb-2.6.12.7z uit in de map C:\ .
 ``   
 
 Het resultaat is dan C:\mongodb\   
@@ -56,14 +56,14 @@ Voer het volgende commando uit** :
 mongod --config  C:\mongodb\config\mongo.config --install
 ``   
 
-** Als mongodb-2.6.12.zip in een andere schijf dan C: is uitgepakt, pas dan eerst de schijfletter in mongo.config aan.
+** Als mongodb-2.6.12.7z in een andere schijf dan C: is uitgepakt, pas dan eerst de schijfletter in mongo.config aan.
 
 Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.   
 
 ## Installatie van Meteor
 
 `` 
-Pak het bestand meteor-[versie].zip uit in de map C:\. 
+Pak het bestand meteor-[versie].7z uit in de map C:\. 
 ``      
 Dit resulteert in de map C:\\.meteor
 
@@ -74,7 +74,7 @@ Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
 
 ## Installatie van Geoide Composer als Windows service
 #### Installatie Geoide Composer 
-``Pak het bestand geoide-composer-[versie].zip uit in de map C:\.``   
+``Pak het bestand geoide-composer-[versie].7z uit in de map C:\.``   
 
 Het resultaat is dan C:\geoide-composer
 
