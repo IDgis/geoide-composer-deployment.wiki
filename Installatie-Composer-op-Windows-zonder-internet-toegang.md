@@ -15,9 +15,10 @@ Er worden 3 zip bestanden via mail aangeleverd:
 - Installeren van Geoide Composer
 - Installeren van initiële database
 
-## Installatie van MongoDB als Windows service
-#### Algemeen
+## Algemeen
 Onderstaande instructie gaat uit van installatie op C:. De Geoide Composer kan ook op een andere schijf worden geïnstalleerd. Lees in dat geval de door u gekozen schijfletter waar in onderstaande instructie schijf C wordt genoemd.
+
+## Installatie van MongoDB als Windows service
 
 #### Installatie MongoDB
 ``
