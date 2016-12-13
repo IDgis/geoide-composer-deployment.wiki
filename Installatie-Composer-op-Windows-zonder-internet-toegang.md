@@ -85,7 +85,7 @@ Voorbeeld: ``nssm-install-meteor-service.bat C: geoide-composer 3010``
 De database van Geoide Composer moet vóór het eerste gebruik worden gevuld.    
 Stappen:    
 1. Stop de Windows service ``geoide-composer``   
-2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\     
+2. Open een terminal (DOS prompt)     
    Voer het restore commando uit:   
    ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``    
    Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
@@ -142,7 +142,8 @@ In de 'resources' items staat de url van de Geoide Composer:
    
 Pas zo nodig het poortnummer aan dat bij installatie van Geoide Composer is opgegeven.
 
-Toelichting: Deze urls worden aangeroepen, telkens als met de Composer een wijziging wordt opgeslagen.   
+Toelichting:   
+Deze urls worden aangeroepen, telkens als met de Composer een wijziging wordt opgeslagen.   
 De Composer geeft na een wijziging een signaal aan de Viewer om de configuratie opnieuw op te halen.
 
 # Verificatie
