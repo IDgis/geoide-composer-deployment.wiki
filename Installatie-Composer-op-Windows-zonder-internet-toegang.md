@@ -77,9 +77,9 @@ start de batch bestand nssm-install-meteor-service.bat met de volgende parameter
 
 Voorbeeld: nssm-install-meteor-service.bat C: geoide-composer 3010
 
-[lokatie meteor installaties] schijfletter van Geoide Composer installatie bijv. C:
-[meteor applicatienaam] : geoide-composer
-[meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010
+[lokatie meteor installaties] schijfletter van Geoide Composer installatie bijv. C:    
+[meteor applicatienaam] : geoide-composer    
+[meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010    
 
 2. Start Windows Service beheer op, selecteer de service ``geoide-composer`` en start de service.
   
