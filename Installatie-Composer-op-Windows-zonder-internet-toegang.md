@@ -21,11 +21,10 @@ Er worden 4 zip bestanden via mail aangeleverd:
 Onderstaande instructie gaat uit van installatie op C:. De Geoide Composer kan ook op een andere schijf worden geïnstalleerd. Lees in dat geval de door u gekozen schijfletter waar in onderstaande instructie schijf C wordt genoemd.
 
 ## Installatie van 7z
-``Open het bestand 7z.zip en kopieer de bestanden 7z1604-x64.exe en 7z1604.exe naar een tijdelijke folder.``    
-``Dubbelklik op het gewenste installatie bestand om de installatie uit te voeren** .``    
-** Gebruik 7z1604-x64.exe voor 64-bit Windows of 7z1604.exe voor 32-bit Windows
+``Open het bestand 7z.zip en kopieer het bestand 7z1604-x64.exe naar een tijdelijke folder.``    
+``Dubbelklik op het installatie bestand om de installatie uit te voeren.``    
 
-Pak alle andere zip files uit met 7z. 
+Pak vervolgens alle andere zip files uit met 7z. 
 
 ## Installatie van MongoDB als Windows service
 
