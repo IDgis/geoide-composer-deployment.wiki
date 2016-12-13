@@ -72,30 +72,24 @@ Het resultaat is dan C:\geoide-composer
 
 #### Geoide Composer als Windows service starten
 1. Open een terminal (als administrator uitvoeren) en ga naar folder ``C:\geoide-composer\nssm\`` en   
-start de batch bestand nssm-install-meteor-service.bat met de volgende parameters:   
-``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``   
-
-Voorbeeld: nssm-install-meteor-service.bat C: geoide-composer 3010
-
-[lokatie meteor installaties] schijfletter van Geoide Composer installatie bijv. C:    
+start het batch bestand ``nssm-install-meteor-service.bat`` met de volgende parameters:   
+``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``     
+Voorbeeld: ``nssm-install-meteor-service.bat C: geoide-composer 3010``    
+[lokatie meteor installaties] : schijfletter van Geoide Composer installatie bijv. C:    
 [meteor applicatienaam] : geoide-composer    
 [meteor poort] : tcp poort die door meteor gebruikt moet worden, bijv 3010    
-
 2. Start Windows Service beheer op, selecteer de service ``geoide-composer`` en start de service.
   
 ## Installeren van initiële database
 #### Installeren initiële dataset voor CRS2 in Geoide Composer 
-De database van Geoide Composer moet vóór eerste gebruik worden gevuld.  
-
-Stappen:
-
+De database van Geoide Composer moet vóór het eerste gebruik worden gevuld.    
+Stappen:    
 1. Stop de Windows service ``geoide-composer``   
-2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\   ?????????????
+2. Open een terminal (DOS prompt) en ga naar C:\Program Files\MongoDB 2.6 Standard\bin\     
    Voer het restore commando uit:   
    ``C:\mongodb\scripts\mongo-restore.bat C:\geoide-composer\data\geoide-composer-basis_crs2 geoide-composer``    
    Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de service naam.   
-3. Start de service ``geoide-composer``  
-
+3. Start de service ``geoide-composer``   
 
 ## Configuratie van Geoide Composer met Geoide Viewer 
 #### Locatie van de Geoide Viewer opgeven aan Geoide Composer
