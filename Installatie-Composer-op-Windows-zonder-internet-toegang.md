@@ -57,7 +57,7 @@ Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.
 `` 
 Pak het bestand meteor-[versie].zip uit in de map C:\. 
 ``      
-Dit resulteert in de map C:\.meteor
+Dit resulteert in de map C:\\.meteor
 
 `` 
 Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
