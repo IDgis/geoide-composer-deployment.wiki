@@ -150,6 +150,8 @@ De Composer geeft na een wijziging een signaal aan de Viewer om de configuratie 
 Ga met een browser naar adres http://localhost:POORT, waar POORT het nummer is, wat met de installatie van Geoide Composer is opgegeven (default 3010).
 ``   
 
-Als alles goed is, verschijnt het hoofdscherm van de Composer en zijn de initieel geladen services, lagen en kaarten zichtbaar.
+Als alles goed is, verschijnt het hoofdscherm van de Composer en zijn de initieel geladen services, lagen en kaarten zichtbaar.    
+Maak nu een account aan om items met de Composer te kunnen aanpassen.    
+Klik op ``Sign in``, voer een gebruikersnaam en wachtwoord in en kies ``Create account``.
 
 NB. Het opstarten in de browser, nadat de service is gestart, kan enige tijd duren omdat meteor eerst de applicatie moet bouwen.   
