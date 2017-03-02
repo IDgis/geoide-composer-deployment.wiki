@@ -1,0 +1,12 @@
+Voor onderstaande instructie is aangenomen dat Windows op C is geïnstalleerd.
+1. Installeer zo nodig 7zip
+2. Stop geoide-composer service
+3. Pak de map C:\Users\<user>\AppData\Local\.meteor in, in het bestand .meteor.7z (ivm lange padnamen)
+4. Kopieer .meteor.7z naar C:\
+5. Pak .meteor.7z uit in C:\.meteor (Moet o.a. resulteren in het bestand C:\.meteor\meteor.bat)
+6. Hernoem de map C:\Users\<user>\AppData\Local\.meteor naar C:\Users\<user>\AppData\Local\.meteor_bak
+6. Voeg C:\.meteor aan de PATH omgevingsvariable
+7. Pas de logon van de geoide-composer service aan naar het local system account
+8. Start de geoide-composer service.
+9. Controleer of de geoide-composer correct is gestart.
+10. Indien correct gestart, verwijder dan de map C:\Users\<user>\AppData\Local\.meteor_bak mbv 7zip FileManager vm lange padnamen.
