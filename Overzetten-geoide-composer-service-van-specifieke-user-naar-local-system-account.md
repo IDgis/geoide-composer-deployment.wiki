@@ -1,6 +1,5 @@
 Voor onderstaande instructie is aangenomen dat Windows op C is geïnstalleerd.
-* 1. blub
-* 2. blub
+
 1. Installeer 7zip als dat nog niet is geïnstalleerd. 7zip is nodig ivm lange padnamen in de meteor map die te lang zijn voor Windows Copy, e.d.
 2. Stop geoide-composer service
 3. Pak de map C:\Users\<user>\AppData\Local\.meteor in, in het bestand .meteor.7z (ivm lange padnamen)
@@ -11,4 +10,4 @@ Voor onderstaande instructie is aangenomen dat Windows op C is geïnstalleerd.
 7. Pas de logon van de geoide-composer service aan naar het local system account
 8. Start de geoide-composer service.
 9. Controleer of de geoide-composer correct is gestart door de composer admin pagina te openen en de viewer service te herstarten.
-10. Indien correct gestart, verwijder dan de map C:\Users\<user>\AppData\Local\bak.meteor mbv 7zip FileManager vm lange padnamen.`hallo`
+10. Indien correct gestart, verwijder dan de map C:\Users\<user>\AppData\Local\bak.meteor mbv 7zip FileManager vm lange padnamen.
