@@ -1,5 +1,5 @@
 Voor onderstaande instructie is aangenomen dat Windows op C is geïnstalleerd.
-1. Installeer zo nodig 7zip
+1. Installeer 7zip als dat nog niet is geïnstalleerd. 7zip is nodig ivm lange padnamen in de meteor map die te lang zijn voor Windows Copy, e.d.
 2. Stop geoide-composer service
 3. Pak de map C:\Users\<user>\AppData\Local\.meteor in, in het bestand .meteor.7z (ivm lange padnamen)
 4. Kopieer .meteor.7z naar C:\
