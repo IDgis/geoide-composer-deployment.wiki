@@ -11,4 +11,4 @@ Voor onderstaande instructie is aangenomen dat Windows op C is geïnstalleerd.
 7. Pas de logon van de geoide-composer service aan naar het local system account
 8. Start de geoide-composer service.
 9. Controleer of de geoide-composer correct is gestart door de composer admin pagina te openen en de viewer service te herstarten.
-10. Indien correct gestart, verwijder dan de map C:\Users\<user>\AppData\Local\bak.meteor mbv 7zip FileManager vm lange padnamen.
+10. Indien correct gestart, verwijder dan de map C:\Users\<user>\AppData\Local\bak.meteor mbv 7zip FileManager vm lange padnamen.`hallo`
