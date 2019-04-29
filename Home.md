@@ -13,8 +13,8 @@ Voor migreren naar een andere server moet je zorgen dat de volumes met de db en 
 
 # Update op windows
 - Stop de service
-- Verwijder de meteor-directory
-- Pak de laatste (of de gewenste) versie van het zip bestand met de programmatuur uit. kopieer de meteor map naar de map geoide-composer. 
+- Verwijder de inhoud van meteor-directory ''c:geoide-composer/meteor''
+- Pak de laatste (of de gewenste) versie van het zip bestand met de programmatuur uit. kopieer de inhoud van meteor map naar de map geoide-composer/meteor. 
 - Bij het updaten naar de laatste versie van de programmatuur, kan het zo zijn dat er ook een nieuwe versie van Meteor nodig is. Verwijder dan de map c:/.meteor en kopieer de map .meteor uit het zip bestand dan naar C:/.meteor
 - Start de servive
 # Migratie op windows
