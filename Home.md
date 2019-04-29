@@ -1,4 +1,3 @@
-Welcome to the geoide-admin-deployment wiki!
 
 # Installatie
 Geoide-Composer wordt momenteel in twee projecten gebruikt. 
