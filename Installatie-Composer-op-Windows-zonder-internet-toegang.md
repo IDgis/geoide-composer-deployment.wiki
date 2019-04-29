@@ -1,5 +1,5 @@
 # Inleiding
-Deze installatieprocedures is niet zoals een standaard meteor applicatie wordt geinstalleerd. Het is hier de bedoeling dat een kant en klaar systeem wordt opgeleverd bij de klant. Op de klant computer is er geen toegang tot het internet. 
+Deze installatieprocedures is niet zoals een standaard meteor applicatie wordt geinstalleerd. Het is hier de bedoeling dat een kant en klaar systeem wordt opgeleverd bij de klant. Op de klant computer gaan we er vanuit dat er geen toegang tot het internet is.
 Dit zorgt ervoor dat meteor niet geinstalleerd kan worden en ook het programma niet zijn eigen afhankelijkheden qua packages kan ophalen. Er wordt dus een van te voren gebouwde applicatie opgeleverd. Hoe deze applicatie gebouwd wordt, is [hier](https://github.com/IDgis/geoide-composer-deployment/wiki/Voorbereiden-offline-installatie) omschreven.
 
 # Benodigdheden
