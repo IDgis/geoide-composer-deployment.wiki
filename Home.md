@@ -12,6 +12,12 @@ Het updaten naar de laatste versie is in docker vrij eenvoudig. Maak een nieuwe 
 # Migratie op docker
 Voor migreren naar een andere server moet je zorgen dat de volumes met de db en de ge-uploade bestanden gebackuped zijn. Deze kunnen je daarna terugzetten op de nieuwe server. De installatie gaat volgens de installatie instructie voor docker.
 
+# Update op windows
+- Stop de service
+- Verwijder de meteor-directory
+- Pak de laatste (of de gewenste) versie van het zip bestand met de programmatuur uit. kopieer de meteor map naar de map geoide-composer. 
+- Bij het updaten naar de laatste versie van de programmatuur, kan het zo zijn dat er ook een nieuwe versie van Meteor nodig is. Verwijder dan de map c:/.meteor en kopieer de map .meteor uit het zip bestand dan naar C:/.meteor
+- Start de servive
 # Migratie op windows
 In het algemeen wordt bij een migratie ook de laatste versie geinstalleerd, waardoor alleen de configuratie moet worden aangepast. Installeer daarom de laatste versie volgens de instructie op windows. Zorg er voor dat het settings.json bestand wel wordt aangepast naar de nieuwe situatie. Hierna kan een MongoDB dump gemaakt worden van de oude installatie. Restore deze op de nieuwe server. De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand.
 
