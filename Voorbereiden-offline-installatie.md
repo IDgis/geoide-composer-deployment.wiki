@@ -10,7 +10,7 @@ Er moeten 4 zip/7z bestanden gemaakt worden:
 1. 7z.zip met het 7-zip programma
 2. mongo-2.6.12.7z met de installatie van mongoDB en configuratiebestanden.
 3. geoide-composer-installed-v\<versie>.7z met daarin een kopie van een geinstalleerde geoide-composer.
-4. meteor--v\<versie>.7z met daarin een geinstalleerde meteor versie.
+4. meteor-v\<versie>.7z met daarin een geinstalleerde meteor versie.
 
 # Zippen
 1. Installeer 7zip als dat nog niet is geïnstalleerd. 7zip is nodig ivm lange padnamen in de meteor map die te lang zijn voor Windows Copy, e.d. Stop het installatie bestand ook in een zip bestand met de naam 7z.zip.
