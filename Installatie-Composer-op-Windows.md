@@ -14,17 +14,17 @@ Er moeten 3 zip bestanden worden gedownload.
 - [database](https://github.com/IDgis/mongodb/releases)   
 ``mongodb-[versieNr].zip`` MongoDB configuratie, data lokatie en scripts    
 Deze wordt eenmalig gebruikt voor de initeele MongoDB data structuur.
-- [configuratie](https://github.com/IDgis/geoide-admin-deployment/releases):   ``geoide-admin-deployment-[versieNr].zip**`` Geoide Composer configuratie, data en scripts      
+- [configuratie](https://github.com/IDgis/geoide-composer-deployment/releases):   ``geoide-composer-deployment-[versieNr].zip**`` Geoide Composer configuratie, data en scripts      
 Deze wordt gebruikt bij de installatie van elke nieuwe Geoide Composer instantie.
-- [programmatuur](https://github.com/IDgis/geoide-admin/releases):  
-``geoide-admin-[versieNr].zip**`` Geoide Composer programmatuur   
+- [programmatuur](https://github.com/IDgis/geoide-composer/releases):  
+``geoide-composer-[versieNr].zip**`` Geoide Composer programmatuur   
 Deze wordt gebruikt bij het installeren van een nieuwe release van Geoide Composer 
 
 Download bij de opgegeven versie van de release, de zip bestanden onder:   
   **Downloads** 
        *Source code (zip)*    
 
-\*\* De naam de van de zip is die van de het github project *geoide-admin*, de naam van het product is *Geoide Composer*.
+\*\* De naam kan nog verwarring opleveren. De naam van het github project *geoide-admin* is veranderd naar *geoide-composer*.
 
 #### Installeren basis programma's   
 Meteor en Mongo worden eenmalig geinstalleerd voor alle instanties van Geoide Composer. 
@@ -34,22 +34,16 @@ De standaard windows installatie installeert meteor altijd onder de gebruikers a
 
   
   [Meteor Installatie](https://www.meteor.com/install), volg de instructies voor Windows.   
-  Start InstallMeteor.exe als administrator.  
-  Wordt lokaal geinstalleerd voor de ingelogde gebruiker:  
+  Meteor wordt lokaal geinstalleerd voor de ingelogde gebruiker:  
   ``C:\Users\USER\AppData\Local\.meteor\``   
-  Sla tijdens installatie de stap 'Create developer account' over.    
-  (Geoide Composer is gebouwd met meteor 1.4)  
-  
-  
-   
+
 #####  *mongoDB - NoSQL database systeem*   
   [Mongo](https://www.mongodb.com/download-center#community)       
   Centrale Mongo applicatie waar alle meteor applicaties mee kunnen verbinden   
-  Kies *Previous Releases*, versie 2.6.12 en download msi 'versie 2.6.12 for Windows server R2' en volg de instructies:   
-  Voer het MSI bestand uit als administrator en kies 'Complete Installation'.  
-  ![Mongo 2.6. download](images/mongo26.png)   
+  Download het bestand [mongodb-win32-x86_64-2008plus-2.6.12-signed.msi](http://downloads.mongodb.org/win32/mongodb-win32-x86_64-2008plus-2.6.12-signed.msi)  
+  Voer het MSI bestand uit als administrator en kies 'Complete Installation'.
   
-  Mongo wordt in een van de standaard Windows folders geinstalleerd C:\Program Files of C:\Program Files (x86)   
+  Mongo wordt de standaard Windows folders geinstalleerd C:\Program Files 
   
   Aanmaken van folder structuur en starten van MongoDB service.   
    1. Kopieer de folder ``mongodb`` uit ``mongo-[versieNr].zip`` naar een schijf.   
