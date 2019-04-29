@@ -9,7 +9,7 @@ Zie voor een standaard installatie van geoide-composer op windows de [wiki-pagin
 Er moeten 4 zip/7z bestanden gemaakt worden:
 1. 7z.zip met het 7-zip programma
 2. mongo-2.6.12.7z met de installatie van mongoDB en configuratiebestanden.
-3. geoide-Composer-installed-v\<versie>.7z met daarin een kopie van een geinstalleerde geoide-composer.
+3. geoide-composer-installed-v\<versie>.7z met daarin een kopie van een geinstalleerde geoide-composer.
 4. meteor--v\<versie>.7z met daarin een geinstalleerde meteor versie.
 
 # Zippen
