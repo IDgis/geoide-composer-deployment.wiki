@@ -1,0 +1,3 @@
+- Installeer meteor
+- Installeer MongoDB
+- Installeer Geoide-Composer
