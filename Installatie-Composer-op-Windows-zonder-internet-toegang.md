@@ -1,8 +1,12 @@
+# Inleiding
+Deze installatieprocedures is niet zoals een standaard meteor applicatie wordt geinstalleerd. Het is hier de bedoeling dat een kant en klaar systeem wordt opgeleverd bij de klant. Op de klant computer is er geen toegang tot het internet. 
+Dit zorgt ervoor dat meteor niet geinstalleerd kan worden en ook het programma niet zijn eigen afhankelijkheden qua packages kan ophalen. Er wordt dus een van te voren gebouwde applicatie opgeleverd. Hoe deze applicatie gebouwd wordt, is [hier](link) omschreven.
+
 # Benodigdheden
 Geoide Composer maakt gebruik van Meteor als runtime omgeving. Meteor maakt weer gebruik van MongoDB als database systeem.   
 De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.   
 Een initiële database voor CRS2 wordt meegeleverd.   
-Benodigde ruimte op C: of D: schijf ca 2 Gb.
+Benodigde ruimte op C: of D: schijf ca 2 Gb. Let op: MongoDB heeft ook meer dan 2GB aan vrije ruimte nodig voor de log bestanden.
 
 De benodigde 4 zip bestanden moeten gedownload worden:
 - [7z]( http://support.idgis.eu/Geoide5/7z.zip) met het 7z zip/unzip programma, nodig bij het uitpakken van 7z bestanden
