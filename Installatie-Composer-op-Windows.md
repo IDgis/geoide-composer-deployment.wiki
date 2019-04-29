@@ -30,12 +30,14 @@ Download bij de opgegeven versie van de release, de zip bestanden onder:
 Meteor en Mongo worden eenmalig geinstalleerd voor alle instanties van Geoide Composer. 
 #####  *Meteor - develop/runtime omgeving*  
 
-De standaard windows installatie installeert meteor altijd onder de gebruikers account waarmee je bent ingelogd. Dit betekent dat je de meteorservice ook alleen kunt draaien onder dit account. Dit is onwenselijk omdat na bijv het wijzigen van een wachtwoord van deze account de service niet meer automatisch opkomt na een herstart.
+De standaard windows installatie installeert meteor altijd onder de gebruikers account waarmee je bent ingelogd. Dit betekent dat je de meteorservice ook alleen kunt draaien onder dit account. Dit is onwenselijk omdat na bijv het wijzigen van een wachtwoord van deze account de service niet meer automatisch opkomt na een herstart. Dit wordt opgelost als we de installatie voorbereiden voor offline installatie
 
   
   [Meteor Installatie](https://www.meteor.com/install), volg de instructies voor Windows.   
   Meteor wordt lokaal geinstalleerd voor de ingelogde gebruiker:  
-  ``C:\Users\USER\AppData\Local\.meteor\``   
+  ``C:\Users\USER\AppData\Local\.meteor\``
+
+Controleer of Meteor goed is geinstalleer door op de commandline 'meteor --version' uit te voeren
 
 #####  *mongoDB - NoSQL database systeem*   
   [Mongo](https://www.mongodb.com/download-center#community)       
@@ -110,17 +112,24 @@ NB. het bestand kan gewijzigd worden terwijl de service draait, wijzigingen word
    ``nssm-install-meteor-service.bat [lokatie meteor installaties] [meteor programma naam] [meteor poort]``   
     ``nssm-install-meteor-service.bat C: geoide-composer 3010``
    
-Zie hier voor nadere [toelichting] (#toelichting).
+Zie hier voor nadere [toelichting](#toelichting).
     
+De standaard gebruiker voor de service is het local system account. Deze heeft de meteor installatie echter niet in zijn PATH staan. Je kunt twee dingen doen om het op te lossen.
+
+Oplossing 1:
 Voer de volgende aanpassingen door:  
 1. Start Windows Service beheer op.     
 2. Ga naar de service ``geoide-composer`` en klik op eigenschappen   
 3. Ga naar tab Aanmelden en voer bij 'Dit account' de naam en wachtwoord in van de gebruiker die meteor heeft geinstalleerd.   
 4. Druk op OK en start de service.   
 
-NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen
+Oplossing 2:
+Voeg de locatie van de meteor installatie toe aan het system PATH. Je kan daarbij overwegen om de Meteor installatie te kopieren naar een lokatie die logisch is voor een systeem brede installatie, bijvoorbeeld c:/.meteor. Gebruik dan wel 7z om .meteor in en uit te pakken, omdat windows zelf klaagt over te lange pad namen.
 
-Zie hier voor een instructie voor [update] van de Composer programmatuur (#composer-update)
+
+NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen.
+
+Zie [hier](#composer-update) voor een instructie voor van de Composer programmatuur.
 
 
 ### Installeren initieele dataset voor CRS in Geoide Composer 
