@@ -8,11 +8,19 @@ De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.
 Een initiële database voor CRS2 wordt meegeleverd.   
 Benodigde ruimte op C: of D: schijf ca 2 Gb. Let op: MongoDB heeft ook meer dan 2GB aan vrije ruimte nodig voor de log bestanden.
 
-De benodigde 4 zip bestanden moeten gedownload worden:
-- [7z]( http://support.idgis.eu/Geoide5/7z.zip) met het 7z zip/unzip programma, nodig bij het uitpakken van 7z bestanden
-- [MongoDB](http://support.idgis.eu/Geoide5/mongo-2.6.12.7z) met mongo installatie bestand en mongo configuratie
+De volgende 5 bestanden moeten op de server aanwezig zijn:
+- Het [7-zip](https://www.7-zip.org/) zip/unzip installatie bestand. 7-zip is nodig bij het uitpakken van 7z bestanden
+- Het MongoDB installatie bestand: mongodb-win32-x86_64-2008plus-2.6.12-signed.msi
+- [mongo](http://support.idgis.eu/Geoide5/mongo-2.6.12.7z) met mongo installatie bestand en mongo configuratie
 - [Meteor](http://support.idgis.eu/Geoide5/meteor-v1.4.1.1.7z) met een geinstalleerde versie van meteor
 - [Geoide Composer](http://support.idgis.eu/Geoide5/geoide-composer-v1.0.1.7z) met een geinstalleerde versie van Geoide Composer
+
+1. het [7-zip](https://www.7-zip.org/) installatiebestand: [7z[versieNr].exe](). 7-zip is nodig bij het uitpakken van 7z bestanden
+2. het MongoDB installatiebestand: [mongodb-win32-x86_64-2008plus-2.6.12-signed.msi]()
+3. configuratiebestanden voor mongo: [mongodb-[versieNr].zip]()
+4. een 7z-bestand met een geinstalleerde meteor instantie: [meteor-[versieNr].7z]()
+5. een 7z-bestand van een geinstalleerde geoide-composer: [geoide-composer-installed-[versieNr].7z]()
+
 
 # Stappen
 - Installeren van 7z
