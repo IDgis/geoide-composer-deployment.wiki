@@ -4,7 +4,7 @@ Voor onderstaande instructie is aangenomen dat:
 - dat het account waaronder meteor oorspronkelijk is geïnstalleerd "idgis" is,
 - dat geoide-composer als een service werkt (en dus ook Meteor en Mongo zijn geinstalleerd). Zie voor een 'online' installatie van geoide-composer op windows de [wiki-pagina](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows)
 
-Er ijn uiteindelijk 5 bestanden nodig:
+Er zijn uiteindelijk 5 bestanden nodig:
 1. het 7-zip programma: 7z[versieNr].exe
 2. het mongo installatie programma: mongodb-win32-x86_64-2008plus-2.6.12-signed.msi
 3. configuratiebestanden voor mongo: mongodb-[versieNr].zip
