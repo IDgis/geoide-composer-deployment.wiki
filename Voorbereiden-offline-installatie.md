@@ -8,8 +8,8 @@ Er zijn uiteindelijk 5 bestanden nodig:
 1. het 7-zip programma: 7z[versieNr].exe
 2. het mongo installatie programma: mongodb-win32-x86_64-2008plus-2.6.12-signed.msi
 3. configuratiebestanden voor mongo: mongodb-[versieNr].zip
-4. een zip met een geinstalleerde meteor instantie: meteor-[versieNr].7z
-5. een zip van een geinstalleerde geoide-composer: geoide-composer-installed-[versieNr].7z
+4. een 7z-bestand met een geinstalleerde meteor instantie: meteor-[versieNr].7z
+5. een 7z-bestandvan een geinstalleerde geoide-composer: geoide-composer-installed-[versieNr].7z
 
 # Zippen
 1. Installeer [7zip](https://www.7-zip.org/) als dat nog niet is geïnstalleerd. 7zip is nodig ivm lange padnamen in de meteor map die te lang zijn voor Windows Copy, e.d.
