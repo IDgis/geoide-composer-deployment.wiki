@@ -36,7 +36,7 @@ Pak vervolgens alle andere .7z en .zip files uit met 7z.
 
 #### Installatie MongoDB
 ``
-Open het bestand mongodb-2.6.12.7z en kopieer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi naar een tijdelijke folder.  Voer het MSI bestand uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
+Voer het bestand mongodb-win32-x86_64-2008plus-2.6.12-signed.msi uit als administrator en kies 'Complete Installation' (dubbelklik op dit bestand  of rechtsklik en kies Installeren).
 ``   
 
 Mongo wordt in de standaard Windows folders geinstalleerd C:\Program Files\ .
@@ -47,7 +47,7 @@ Voeg het pad "C:\Program Files\MongoDB 2.6 Standard\bin" toe aan de systeem omge
 
 #### MongoDB als Windows service starten
 `` 
-Pak het bestand mongodb-2.6.12.7z uit in de map C:\ .
+Pak het bestand mongodb-[versieNr].zip uit in de map C:\ .
 ``   
 
 Het resultaat is dan C:\mongodb\   
@@ -62,7 +62,7 @@ Voer het volgende commando uit** :
 mongod --config  C:\mongodb\config\mongo.config --install
 ``   
 
-** Als mongodb-2.6.12.7z in een andere schijf dan C: is uitgepakt, pas dan eerst de schijfletter in mongo.config aan.
+** Als mongodb-[versieNr].zip in een andere schijf dan C: is uitgepakt, pas dan eerst de schijfletter in mongo.config aan.
 
 Verifieer in Windows Services beheer of MongoDB service is toegevoegd en draait.   
 
