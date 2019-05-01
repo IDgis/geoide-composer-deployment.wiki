@@ -66,15 +66,15 @@ NB. Als een andere schijf dan C of D of een andere folder wordt gebruikt, dan mo
  
 *Geoide Composer*   
    
-Kopieer de folder geoide-composer uit  ``geoide-admin-deployment-[versieNr].zip`` naar een schijf.   
+Kopieer de folder geoide-composer uit  ``geoide-composer-deployment-[versieNr].zip`` naar een schijf.   
   Het resultaat is dan bijvoorbeeld ``C:\geoide-composer``   
 
 
 #### Installeren van Geoide Composer
-1. Open de programmatuur zip:  ``geoide-admin-[versieNr].zip``   
+1. Open de programmatuur zip:  ``geoide-composer-[versieNr].zip``   
 2. ga naar ``C:\geoide-composer\``
-3. kopieer inhoud van zip (onder ``geoide-admin-[versieNr]``, dus niet deze foldernaam zelf) naar ``C:\geoide-composer\meteor\``
-4. Ga in de command prompt naar ``C:\geoide-composert\meteor`` en voer daar de volgende regel uit: ``meteor npm install --save``
+3. kopieer inhoud van zip (onder ``geoide-composer-[versieNr]``, dus niet deze foldernaam zelf) naar ``C:\geoide-composer\meteor\``
+4. Ga in de command prompt naar ``C:\geoide-composer\meteor`` en voer daar de volgende regel uit: ``meteor npm install --save``
 5. Pas ondertussen de configuratie aan:   
 
 ##### Configuratie   
@@ -101,7 +101,7 @@ De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie
     Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
     Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
-    Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
+    Het is aan te bevelen om hier de locatie van de images folder van de viewer configuratie te gebruiken bijv   "C:/geoide-crs-config/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\\"). 
   
 NB. het bestand kan gewijzigd worden terwijl de service draait, wijzigingen worden vanzelf overgenomen.
 
@@ -244,7 +244,7 @@ blijkt tot problemen te kunnen leiden in de applicatie, in ieder geval bij gebru
      |        out.log
      |        err.log
      |    \-- meteor\       # meteor programma
-     |       (inhoud van folder geoide-admin-[versieNr] uit zip file)
+     |       (inhoud van folder geoide-composer-[versieNr] uit zip file)
      |    \-- nssm\         # scripts voor het maken en starten van het meteor programma als Windows service  
      |    \-- upload\       # lokatie voor geÃ¼ploade legendGraphic plaatjes en scripts
      |
