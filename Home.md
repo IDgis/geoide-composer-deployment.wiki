@@ -13,7 +13,12 @@ Voor migreren naar een andere server moet je zorgen dat de volumes met de db en 
 
 
 # Migratie op Windows
-In het algemeen wordt bij een migratie ook de laatste versie geinstalleerd, waardoor alleen de configuratie moet worden aangepast. Installeer daarom de laatste versie volgens de instructie op windows. Zorg er voor dat het settings.json bestand wel wordt aangepast naar de nieuwe situatie. Hierna kan een MongoDB dump gemaakt worden van de oude installatie. Restore deze op de nieuwe server. De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand.
+In het algemeen wordt bij een migratie ook de laatste versie geinstalleerd, waardoor alleen de configuratie moet worden aangepast. 
+
+- Installeer daarom de laatste versie volgens de instructie op windows. 
+- Zorg er voor dat het settings.json bestand wel wordt aangepast naar de nieuwe situatie. 
+- Hierna kan een MongoDB dump gemaakt worden van de oude installatie. Restore deze op de nieuwe server. Voor een uitgebreidere instructie zie de [README.md](https://github.com/IDgis/mongodb/tree/master/mongodb/scripts) in het bestand ``C:\mongodb\scripts``. 
+- De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand.
 
 # Update op Windows
 
