@@ -6,7 +6,7 @@ Voor onderstaande instructie is aangenomen dat:
 
 Zie voor een standaard installatie van geoide-composer op windows de [wiki-pagina](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows)
 
-Er moeten 4 zip/7z bestanden gemaakt worden:
+Er moeten 2 zip/7z bestanden gemaakt worden:
 1. 7z.zip met het 7-zip programma
 2. mongo-2.6.12.7z met de installatie van mongoDB en configuratiebestanden.
 3. geoide-composer-installed-[versieNr].7z met daarin een kopie van een geinstalleerde geoide-composer.
