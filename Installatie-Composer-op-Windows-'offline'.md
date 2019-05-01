@@ -131,7 +131,7 @@ De volgende onderdelen moeten aangepast worden aan de huidige Composer instantie
     Geoide Composer roept deze url aan telkens als er iets wordt opgeslagen.    
     Hierdoor blijft de Viewer up-to-date bij wijzigingen met de Composer.   
   * uploadFolder - dit is de folder waar legendGraphic plaatjes, die met de Geoide Composer zijn geüpload, worden bewaard.   
-    Bijv   "C:/geoide-composer/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\"). 
+    Bijv   "C:/geoide-composer/images/"  (gebruik hier "/" in plaats van de in Windows gebruikelijke "\\"). 
 
 #### Locatie van Geoide Composer opgeven aan de Geoide Viewer 
 In de configuratie van Geoide Viewer staan de url's waarmee de database van Geoide Composer kan worden opgehaald.   
