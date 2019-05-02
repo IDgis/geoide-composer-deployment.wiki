@@ -129,7 +129,7 @@ Voeg de locatie van de meteor installatie toe aan het system PATH. Je kan daarbi
 
 NB. Het opstarten kan lang duren omdat meteor eerst de applicatie moet bouwen.
 
-Zie [hier](#composer-update) voor een instructie voor van de Composer programmatuur.
+Zie [hier](#composer-update) voor een instructie voor het updaten van de Composer programmatuur.
 
 
 ### Installeren initieele dataset voor CRS in Geoide Composer 
