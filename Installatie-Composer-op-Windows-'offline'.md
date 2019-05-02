@@ -80,7 +80,7 @@ Voeg het pad C:\.meteor toe aan de systeem omgevingsvariabele PATH.
 
 ## Installatie van Geoide Composer als Windows service
 #### Installatie Geoide Composer 
-``Pak het bestand geoide-composer-[versie].7z uit in de map C:\.``   
+``Pak het bestand geoide-composer-installed-[versie].7z uit in de map C:\.``   
 
 Het resultaat is dan C:\geoide-composer
 
