@@ -5,6 +5,7 @@ Standaard wordt een bestaande installatie verhuist. In overleg kan ook de laatst
 - Zorg er voor dat het settings.json bestand wel wordt aangepast naar de nieuwe situatie. 
 - Hierna kan een MongoDB dump gemaakt worden van de oude installatie. Restore deze op de nieuwe server. Voor een uitgebreidere instructie zie de [README.md](https://github.com/IDgis/mongodb/tree/master/mongodb/scripts) in het bestand ``C:\mongodb\scripts``. 
 - De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand.
+- Pas eventueel de url's naar de wms/wfs services aan.
 
 # Update op Windows
 
