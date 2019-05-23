@@ -1,4 +1,4 @@
-
+<div align="right"><A href="https://github.com/IDgis/geoide-develop/wiki">Geoide-overzicht</A></div> 
 # Installatie
 Geoide-Composer wordt momenteel in twee projecten gebruikt. 
 1. De composer is geinstalleerd bij alle CRS2 klanten in combinatie met geoide-vfp (ca/crs viewer). Dit betreft een windows omgeving.
