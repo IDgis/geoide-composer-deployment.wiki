@@ -4,7 +4,7 @@ Standaard wordt een bestaande installatie verhuist. In overleg kan ook de laatst
 - Installeer de laatste versie volgens de instructie op windows. Gebruik echter niet de zip bestanden van een release, maar gebruik de bestaande bestanden van de oude server. Standaard zijn dit de mappen c:/mongodb, c:/geoide-composer en c:/.meteor 
 - Zorg er voor dat het settings.json bestand wel wordt aangepast naar de nieuwe situatie. 
 - Hierna kan een MongoDB dump gemaakt worden van de oude installatie. Restore deze op de nieuwe server. Voor een uitgebreidere instructie zie de [README.md](https://github.com/IDgis/mongodb/tree/master/mongodb/scripts) in het bestand ``C:\mongodb\scripts``. 
-- De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand.
+- De ge-uploade bestanden moeten ook verplaatst worden. De locatie staat in het settings.json bestand onder `legendGraphic->uploadFolder`
 - Installeer Geoide Composer als een service
 - Controleer de composer op localhost:3010
 - Pas eventueel in de composer applicatie de url's naar de wms/wfs services aan.
