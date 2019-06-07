@@ -18,9 +18,9 @@ Benodigde ruimte op C: of D: schijf ca 2 Gb. Let op: MongoDB heeft ook meer dan 
 De volgende 5 bestanden moeten op de server aanwezig zijn:
 1. het [7-zip](https://www.7-zip.org/) installatiebestand: [7z[versieNr].exe](https://www.7-zip.org/). 7-zip is nodig bij het uitpakken van 7z bestanden
 2. het MongoDB installatiebestand: [mongodb-win32-x86_64-2008plus-2.6.12-signed.msi](http://downloads.mongodb.org/win32/mongodb-win32-x86_64-2008plus-2.6.12-signed.msi)
-3. configuratiebestanden voor mongo: [mongodb-[versieNr].zip](https://github.com/IDgis/mongodb/releases)
-4. een 7z-bestand met een geinstalleerde meteor instantie: [meteor-[versieNr].7z]()
-5. een 7z-bestand van een geinstalleerde geoide-composer: [geoide-composer-installed-[versieNr].7z]()
+3. configuratiebestanden voor mongo: [mongodb-[versieNr].zip](https://148.251.183.26/geoide-installatie/mongodb-1.0.1.zip)
+4. een 7z-bestand met een geinstalleerde meteor instantie: [meteor-[versieNr].7z](https://148.251.183.26/geoide-installatie/meteor-1.8.1.7z)
+5. een 7z-bestand van een geinstalleerde geoide-composer: [geoide-composer-installed-[versieNr].7z](https://148.251.183.26/geoide-installatie/geoide-composer-installed-v1.2.2.7z)
 
 
 # Stappen
