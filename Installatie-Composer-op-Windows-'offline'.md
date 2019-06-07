@@ -6,7 +6,7 @@ Dit zorgt ervoor dat meteor niet geinstalleerd kan worden en ook het programma n
 Hoe deze applicatie gebouwd wordt, is [hier](https://github.com/IDgis/geoide-composer-deployment/wiki/Voorbereiden-offline-installatie) omschreven.
 
 # Systeemvereisten
-- Mongo 2.6
+- - Windows versie 2008R2, 2012, 2012R2 of 2016 ivm Mongo 2.6
 - Altijd minimaal 2 GB aan vrije ruimte op de harde schijf waar Mongo de logs bewaart. Zonder deze vrije ruimte werkt Mongo niet.
 
 # Benodigdheden
