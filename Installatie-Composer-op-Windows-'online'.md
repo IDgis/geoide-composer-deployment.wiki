@@ -10,14 +10,14 @@ U kunt hier desgewenst een andere schijf gebruiken.
 Voor het openen en uitpakken van zip bestanden wordt het programma [7-zip](http://www.7-zip.org/) aangeraden.
  
 #### Installatieset van Geoide Composer (initieel)
-Er moeten 3 zip bestanden worden gedownload.   
-- [database](https://github.com/IDgis/mongodb/releases)   
+Er moeten 3 zip bestanden worden gedownload. Download elke keer de source code zip. Deze resulteert in de gewenst bestandsnaam.
+- [database](https://github.com/IDgis/mongodb/releases/latest)   
 ``mongodb-[versieNr].zip`` MongoDB configuratie, data lokatie en scripts    
 Deze wordt eenmalig gebruikt voor de initieele MongoDB data structuur.
-- [configuratie](https://github.com/IDgis/geoide-composer-deployment/releases/latest):   ``geoide-composer-deployment-[versieNr].zip**`` Download de source code zip. Geoide Composer configuratie, data en scripts      
+- [configuratie](https://github.com/IDgis/geoide-composer-deployment/releases/latest):   ``geoide-composer-deployment-[versieNr].zip**`` Geoide Composer configuratie, data en scripts      
 Deze wordt gebruikt bij de installatie van elke nieuwe Geoide Composer instantie.
 - [programmatuur](https://github.com/IDgis/geoide-composer/releases/latest):  
-``geoide-composer-[versieNr].zip**`` Download de source code zip. Geoide Composer programmatuur. 
+``geoide-composer-[versieNr].zip**`` Geoide Composer programmatuur. 
 Deze wordt gebruikt bij het installeren van een nieuwe release van Geoide Composer 
 
 Download bij de opgegeven versie van de release, de zip bestanden onder:   
