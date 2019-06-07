@@ -146,7 +146,7 @@ Waarbij geoide-composer (de database naam) gelijk is aan de programma naam en de
 ### Geoide Composer programma
 1. Kijk of de service onder de opgegeven naam is geïnstalleerd (Windows beheer, services) en draait
 2. Ga met een browser naar http://Composer-host:Composer-port
-   (bijv http://localhost:3020)
+   (bijv http://localhost:3010)
 3. Maak een nieuwe gebruiker aan en log in, de Composer is nu klaar voor gebruik   
 4. Controleer of de initieele dataset geladen is.
 5. Ga naar services en wijzig de url naar de interne wms en wfs service (service-crs-wms en service-crs-wfs).
