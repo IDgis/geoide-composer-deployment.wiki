@@ -16,7 +16,7 @@ Er moeten 3 zip bestanden worden gedownload.
 Deze wordt eenmalig gebruikt voor de initieele MongoDB data structuur.
 - [configuratie](https://github.com/IDgis/geoide-composer-deployment/releases/latest):   ``geoide-composer-deployment-[versieNr].zip**`` Download de source code zip. Geoide Composer configuratie, data en scripts      
 Deze wordt gebruikt bij de installatie van elke nieuwe Geoide Composer instantie.
-- [programmatuur](https://github.com/IDgis/geoide-composer/releases):  
+- [programmatuur](https://github.com/IDgis/geoide-composer/releases/latest):  
 ``geoide-composer-[versieNr].zip**`` Geoide Composer programmatuur   
 Deze wordt gebruikt bij het installeren van een nieuwe release van Geoide Composer 
 
