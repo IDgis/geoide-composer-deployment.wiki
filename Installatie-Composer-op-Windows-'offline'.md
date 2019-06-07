@@ -5,6 +5,11 @@ Dit zorgt ervoor dat meteor niet geinstalleerd kan worden en ook het programma n
 
 Hoe deze applicatie gebouwd wordt, is [hier](https://github.com/IDgis/geoide-composer-deployment/wiki/Voorbereiden-offline-installatie) omschreven.
 
+# Systeemvereisten
+- Meteor
+- Mongo 2.6.12
+- Altijd minimaal 2 GB aan vrije ruimte op de harde schijf waar Mongo de logs bewaart. Zonder deze vrije ruimte werkt Mongo niet.
+
 # Benodigdheden
 Geoide Composer maakt gebruik van Meteor als runtime omgeving. Meteor maakt weer gebruik van MongoDB als database systeem.   
 De versies van Composer, Meteor en MongoDB zijn op elkaar afgestemd.   
