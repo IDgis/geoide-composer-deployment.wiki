@@ -2,7 +2,7 @@ Hier wordt beschreven wat er moet gebeuren om een offline installatie van de Geo
 Voor onderstaande instructie is aangenomen dat: 
 - Windows op C is geïnstalleerd, 
 - dat het account waaronder meteor oorspronkelijk is geïnstalleerd "idgis" is,
-- dat geoide-composer als een service werkt (en dus ook Meteor en Mongo zijn geinstalleerd). Zie voor een 'online' installatie van geoide-composer op windows de [wiki-pagina](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'online')
+- dat geoide-composer als een service werkt conform de handleiding voor online installatie (en dus ook Meteor en Mongo zijn geinstalleerd). Zie voor een 'online' installatie van geoide-composer op windows de [wiki-pagina](https://github.com/IDgis/geoide-composer-deployment/wiki/Installatie-Composer-op-Windows-'online')
 
 Er zijn uiteindelijk 5 bestanden nodig. 
 1. het 7-zip programma: 7z[versieNr].exe
